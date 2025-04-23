@@ -1,5 +1,3 @@
-Welcome to the pipelines-appservice-lib wiki!
-
 Make sure your PR covers below:
 1. Add issue that is fixed in PR description.
 1. Update the package version in package.json.
