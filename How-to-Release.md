@@ -7,6 +7,5 @@ PR Steps:
 Release Steps:
 1. Go to the folder for specific package.
 1. Run: npm install
-1. Build that specific package.
 1. Run: npm login
 1. Run: npm run build && npm run copypackage && cd lib && npm publish
